@@ -89,6 +89,7 @@ export default class MyEntityController extends BaseEntityController {
 
   public constructor(options: MyEntityControllerOptions = {}) {
     super();
+
     this.jumpVelocity = options.jumpVelocity ?? this.jumpVelocity;
     this.runVelocity = options.runVelocity ?? this.runVelocity;
     this.walkVelocity = options.walkVelocity ?? this.walkVelocity;

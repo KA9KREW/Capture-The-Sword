@@ -1332,7 +1332,7 @@ startServer(world => {
     const playerEntity = new PlayerEntity({
       player,
       name: randomName,
-      modelUri: 'models/players/player.gltf',
+      modelUri: 'models/white-player.gltf',
       modelScale: 0.5,
       controller: new MyEntityController(),
     });
