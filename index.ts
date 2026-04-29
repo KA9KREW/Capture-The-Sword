@@ -2,6 +2,7 @@ import {
   startServer,
   PlayerEntity,
   Entity,
+  BlockTextureRegistry,
   Quaternion,
   RigidBodyType,
   ColliderShape,
@@ -14,6 +15,9 @@ import {
   PlayerEvent,
   EntityModelAnimationLoopMode,
 } from 'hytopia';
+
+// Some hosts mount /app as read-only, so atlas generation must stay disabled.
+BlockTextureRegistry.instance.generate = false;
 
 import MyEntityController from './MyEntityController';
 
